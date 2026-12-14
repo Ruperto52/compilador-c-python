@@ -1,6 +1,20 @@
 # Compilador Modular de Lenguaje C en Python
 
-Proyecto final de la materia de **Compiladores** desarrollado en Python 3 con interfaz gráfica (`Tkinter / ttk`) que permite visualizar paso a paso todas las etapas del **Frontend** y **Backend**.
+Compilador modular de lenguaje C desarrollado en Python 3 con interfaz gráfica paso a paso (`Tkinter / ttk`), analizador léxico/sintáctico LL(k), AST gráfico con exportación SVG, análisis semántico, generación y optimización de código intermedio (TAC), ensamblador MIPS32 y máquina virtual integrada. Proyecto final de la materia de **Compiladores** diseñado para visualizar de forma clara todas las etapas del **Frontend** y **Backend**.
+
+## Instalación y Ejecución Rápida desde GitHub
+
+```bash
+git clone https://github.com/Ruperto52/compilador-c-python.git
+cd compilador-c-python
+python3 main.py
+```
+
+> **Nota para Windows:** si `python3` no está reconocido en tu terminal, usa `python main.py` en el último paso.
+
+## Requisitos
+
+No requiere instalar paquetes externos (`pip`): utiliza únicamente la biblioteca estándar de Python 3 y `tkinter` (incluido por defecto en Python para Windows y macOS; en Ubuntu/Debian se instala con `sudo apt install python3-tk`).
 
 ## Arquitectura Modular
 
@@ -29,9 +43,7 @@ compilador_c/
     └── test_compiler.py        # Suite de pruebas unitarias (unittest)
 ```
 
-## Requisitos y Ejecución
-
-No requiere bibliotecas externas fuera de la biblioteca estándar de Python 3 (solo `tkinter`, incluido por defecto en Python para Windows y macOS; en Ubuntu/Debian: `sudo apt install python3-tk`).
+## Uso
 
 ### Modo Interfaz Gráfica (GUI)
 ```bash
